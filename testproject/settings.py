@@ -25,7 +25,9 @@ SECRET_KEY = 'django-insecure-0ag(dh=jy96f&wkzrn))1jn*&_7y4^unw9(qc(b^2ri!v(k%l#
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+import os
+
+ALLOWED_HOSTS = ['tallytest-budeexd8bdh8a8cu.centralindia-01.azurewebsites.net', 'localhost', '127.0.0.1']
 
 
 # Application definition
@@ -37,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'testapp',
 ]
 
 MIDDLEWARE = [
